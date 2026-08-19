@@ -1,0 +1,245 @@
+/* 1. Global Reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* 2. Page Styling */
+body {
+  font-family: 'Segoe UI', system-ui, sans-serif;
+  background: linear-gradient(135deg, #0f172a, #1e1b4b, #312e81);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  min-height: 100vh;
+  padding: 20px;
+}
+
+
+/* 3. Profile Card */
+.profile-card {
+  width: 350px;
+
+  padding: 35px 28px;
+
+  text-align: center;
+
+  background: rgba(255, 255, 255, 0.95);
+
+  border-radius: 20px;
+
+  box-shadow:
+    0 20px 40px rgba(0, 0, 0, 0.3);
+
+  transition: all 0.3s ease;
+}
+
+/* Card Hover Effect */
+.profile-card:hover {
+  transform: translateY(-8px);
+
+  box-shadow:
+    0 25px 50px rgba(0, 0, 0, 0.4);
+}
+
+
+/* 4. Avatar Container */
+.avatar-container {
+  position: relative;
+
+  width: 110px;
+  height: 110px;
+
+  margin: 0 auto 18px;
+}
+
+
+/* 5. Profile Image */
+.avatar {
+  width: 110px;
+  height: 110px;
+
+  border-radius: 50%;
+
+  object-fit: cover;
+
+  border: 5px solid #6366f1;
+
+  display: block;
+}
+
+
+/* 6. Online Status Indicator */
+.status-dot {
+  position: absolute;
+
+  right: 4px;
+  bottom: 5px;
+
+  width: 20px;
+  height: 20px;
+
+  background-color: #22c55e;
+
+  border: 3px solid white;
+
+  border-radius: 50%;
+}
+
+
+/* 7. Name */
+.name {
+  font-size: 1.5rem;
+
+  color: #111827;
+
+  font-weight: 700;
+
+  letter-spacing: 0.5px;
+
+  margin-bottom: 6px;
+}
+
+
+/* 8. Developer Title */
+.title {
+  font-size: 0.95rem;
+
+  color: #6366f1;
+
+  font-weight: 700;
+
+  margin-bottom: 14px;
+}
+
+
+/* 9. Bio */
+.bio {
+  font-size: 0.9rem;
+
+  color: #4b5563;
+
+  line-height: 1.6;
+
+  margin-bottom: 22px;
+}
+
+
+/* 10. Skills Container */
+.skills {
+  display: flex;
+
+  justify-content: center;
+
+  gap: 8px;
+
+  flex-wrap: wrap;
+
+  margin-bottom: 26px;
+}
+
+
+/* 11. Skill Badges */
+.badge {
+  background-color: #eef2ff;
+
+  color: #4338ca;
+
+  font-size: 0.78rem;
+
+  font-weight: 700;
+
+  padding: 7px 13px;
+
+  border-radius: 20px;
+
+  border: 1px solid #c7d2fe;
+
+  transition: all 0.25s ease;
+}
+
+
+/* Badge Hover Effect */
+.badge:hover {
+  background-color: #6366f1;
+
+  color: white;
+
+  transform: translateY(-3px);
+
+  box-shadow:
+    0 5px 12px rgba(99, 102, 241, 0.3);
+
+  cursor: pointer;
+}
+
+
+/* 12. Button Container */
+.actions {
+  display: flex;
+
+  gap: 12px;
+}
+
+
+/* 13. Common Button Styling */
+.btn {
+  flex: 1;
+
+  text-decoration: none;
+
+  font-size: 0.9rem;
+
+  font-weight: 700;
+
+  padding: 11px 16px;
+
+  border-radius: 10px;
+
+  transition: all 0.25s ease;
+}
+
+
+/* 14. GitHub Button */
+.btn-primary {
+  background-color: #111827;
+
+  color: white;
+}
+
+
+/* GitHub Hover */
+.btn-primary:hover {
+  background-color: #000000;
+
+  transform: translateY(-3px);
+
+  box-shadow:
+    0 7px 15px rgba(0, 0, 0, 0.25);
+}
+
+
+/* 15. LinkedIn Button */
+.btn-secondary {
+  background-color: white;
+
+  color: #4338ca;
+
+  border: 2px solid #6366f1;
+}
+
+
+/* LinkedIn Hover */
+.btn-secondary:hover {
+  background-color: #6366f1;
+
+  color: white;
+
+  transform: translateY(-3px);
+
+  box-shadow:
+    0 7px 15px rgba(99, 102, 241, 0.3);
+}
